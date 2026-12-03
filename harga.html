@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <meta name="description" content="Daftar harga jasa jahit Queen Tailor: baju wanita, baju pria, kebaya, seragam, dan permak. Harga jelas dari awal, belum termasuk kain." />
+    <title>Daftar Harga — Queen Tailor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <style>
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]), a.btn, a.chip { min-height: 2.25rem; }
+      * { box-sizing: border-box; }
+      :root{
+        --bg:#fdfcfa; --surface:#ffffff; --surface2:#f6efe7;
+        --ink:#2b1a1e; --muted:#6f5c60; --line:#e7dcd2;
+        --maroon:#7a1f2b; --maroon-deep:#57141f; --gold:#a97a24; --gold-soft:#f3e5c8;
+        --wa:#1faa55; --wa-deep:#128c46;
+        --shadow:0 10px 30px rgba(87,20,31,.10);
+        color-scheme: light dark;
+      }
+      @media (prefers-color-scheme: dark){
+        :root{
+          --bg:#161013; --surface:#211a1d; --surface2:#2a2126;
+          --ink:#f4eae4; --muted:#c4acae; --line:#3d2f34;
+          --maroon:#e39aa4; --maroon-deep:#f0b7be; --gold:#d9ab54; --gold-soft:#3a2f1c;
+          --shadow:0 10px 30px rgba(0,0,0,.45);
+        }
+      }
+      html{ scroll-behavior:smooth; }
+      body{ margin:0; font-family:"Plus Jakarta Sans",system-ui,sans-serif; background:var(--bg); color:var(--ink); line-height:1.6; }
+      img{ max-width:100%; display:block; }
+      h1,h2,h3{ font-family:"Playfair Display",serif; line-height:1.15; margin:0; }
+      .wrap{ max-width:1120px; margin:0 auto; padding:0 20px; }
+      section{ padding:64px 0; }
+      .sec-head{ max-width:640px; margin-bottom:34px; }
+      .sec-head h2{ font-size:clamp(1.7rem,4.5vw,2.4rem); font-weight:800; margin-bottom:10px; }
+      .sec-head p{ color:var(--muted); margin:0; }
+      .rule{ width:56px; height:3px; background:var(--gold); border-radius:2px; margin-bottom:16px; }
+
+      /* ---------- nav ---------- */
+      header.nav{ position:sticky; top:0; z-index:50; background:color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+      .nav-in{ display:flex; align-items:center; justify-content:space-between; gap:12px; padding:10px 0; }
+      .brand{ font-family:"Playfair Display",serif; font-weight:800; font-size:1.3rem; color:var(--ink); text-decoration:none; letter-spacing:.2px; }
+      .brand span{ color:var(--maroon); }
+      .nav-links{ display:flex; gap:4px; align-items:center; }
+      .nav-links a{ color:var(--ink); text-decoration:none; font-weight:600; font-size:.92rem; padding:8px 10px; border-radius:8px; display:inline-flex; align-items:center; }
+      .nav-links a:hover{ background:var(--surface2); }
+      @media (max-width:720px){ .nav-links a:not(.btn){ display:none; } }
+
+      .btn{ display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:10px 20px; border-radius:10px; font-weight:700; text-decoration:none; font-size:.95rem; border:1px solid transparent; cursor:pointer; transition:transform .15s ease, background .15s ease; }
+      .btn:active{ transform:scale(.98); }
+      .btn-wa{ background:var(--wa); color:#fff; }
+      .btn-wa:hover{ background:var(--wa-deep); }
+      .btn-ghost{ border-color:var(--line); color:var(--ink); background:var(--surface); }
+      .btn-ghost:hover{ background:var(--surface2); }
+      .btn-maroon{ background:var(--maroon); color:#fff; }
+      @media (prefers-color-scheme: dark){ .btn-maroon{ color:#241016; } }
+
+      /* ---------- hero ---------- */
+      .hero{ padding:48px 0 64px; }
+      .hero-grid{ display:grid; grid-template-columns:1.05fr .95fr; gap:44px; align-items:center; }
+      @media (max-width:860px){ .hero-grid{ grid-template-columns:1fr; gap:28px; } }
+      .hero h1{ font-size:clamp(2.2rem,6vw,3.4rem); font-weight:800; margin-bottom:16px; }
+      .hero h1 em{ font-style:italic; color:var(--maroon); }
+      .hero p.lead{ font-size:1.08rem; color:var(--muted); margin:0 0 24px; max-width:34rem; }
+      .hero-cta{ display:flex; gap:12px; flex-wrap:wrap; margin-bottom:26px; }
+      .hero-points{ display:flex; flex-wrap:wrap; gap:8px; }
+      .chip{ display:inline-flex; align-items:center; gap:6px; background:var(--surface2); border:1px solid var(--line); border-radius:999px; padding:6px 14px; font-size:.85rem; font-weight:600; }
+      .chip svg{ flex:none; }
+      .hero-img{ border-radius:18px; overflow:hidden; box-shadow:var(--shadow); }
+      .hero-img img{ width:100%; height:100%; object-fit:cover; aspect-ratio:4/3; }
+      .loc-line{ display:flex; gap:8px; align-items:flex-start; color:var(--muted); font-size:.95rem; margin-top:18px; }
+      .loc-line svg{ flex:none; margin-top:3px; }
+
+      /* ---------- layanan ---------- */
+      .svc-grid{ display:grid; grid-template-columns:repeat(6,1fr); gap:18px; }
+      .svc{ background:var(--surface); border:1px solid var(--line); border-radius:16px; overflow:hidden; display:flex; flex-direction:column; box-shadow:0 2px 10px rgba(87,20,31,.04); }
+      .svc:nth-child(1){ grid-column:span 3; } .svc:nth-child(2){ grid-column:span 3; }
+      .svc:nth-child(3){ grid-column:span 2; } .svc:nth-child(4){ grid-column:span 2; } .svc:nth-child(5){ grid-column:span 2; }
+      @media (max-width:860px){ .svc{ grid-column:span 6 !important; } }
+      .svc img{ width:100%; height:210px; object-fit:cover; }
+      .svc:nth-child(-n+2) img{ height:250px; }
+      .svc-body{ padding:18px 20px 20px; display:flex; flex-direction:column; gap:8px; flex:1; }
+      .svc-body h3{ font-size:1.25rem; }
+      .svc-body p{ margin:0; color:var(--muted); font-size:.94rem; flex:1; }
+      .svc-foot{ display:flex; align-items:center; justify-content:space-between; gap:10px; margin-top:8px; }
+      .price-from{ font-weight:800; color:var(--maroon); white-space:nowrap; }
+      .price-from small{ display:block; font-weight:600; color:var(--muted); font-size:.72rem; text-transform:uppercase; letter-spacing:.06em; }
+      .svc-order{ font-weight:700; color:var(--wa-deep); text-decoration:none; display:inline-flex; align-items:center; gap:6px; padding:8px 6px; }
+      @media (prefers-color-scheme: dark){ .svc-order{ color:#5fd598; } }
+
+      /* ---------- harga ---------- */
+      .harga{ background:var(--surface2); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+      .price-table{ background:var(--surface); border:1px solid var(--line); border-radius:16px; overflow:hidden; }
+      .prow{ display:flex; justify-content:space-between; align-items:baseline; gap:16px; padding:15px 22px; border-bottom:1px solid var(--line); }
+      .prow:last-child{ border-bottom:none; }
+      .prow .item b{ display:block; font-size:1rem; }
+      .prow .item span{ color:var(--muted); font-size:.86rem; }
+      .prow .val{ font-weight:800; white-space:nowrap; color:var(--maroon); text-align:right; }
+      .prow .val small{ display:block; color:var(--muted); font-weight:600; font-size:.72rem; }
+      .harga-note{ color:var(--muted); font-size:.88rem; margin-top:16px; max-width:46rem; }
+
+      /* ---------- kepercayaan ---------- */
+      .trust{ background:var(--maroon-deep); color:#fdf3ec; }
+      @media (prefers-color-scheme: dark){ .trust{ background:#241419; color:var(--ink); } }
+      .trust .sec-head p{ color:#eec9cd; }
+      @media (prefers-color-scheme: dark){ .trust .sec-head p{ color:var(--muted); } }
+      .trust h2{ color:#fff; }
+      @media (prefers-color-scheme: dark){ .trust h2{ color:var(--ink); } }
+      .steps{ display:grid; grid-template-columns:repeat(5,1fr); gap:14px; margin-bottom:40px; }
+      @media (max-width:980px){ .steps{ grid-template-columns:repeat(2,1fr); } }
+      @media (max-width:520px){ .steps{ grid-template-columns:1fr; } }
+      .step{ background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.16); border-radius:14px; padding:18px; }
+      @media (prefers-color-scheme: dark){ .step{ background:var(--surface); border-color:var(--line); } }
+      .step .num{ width:38px; height:38px; border-radius:50%; background:var(--gold); color:#241a05; font-weight:800; display:flex; align-items:center; justify-content:center; font-size:1.05rem; margin-bottom:12px; }
+      .step h3{ font-family:"Plus Jakarta Sans",sans-serif; font-size:1rem; font-weight:800; margin-bottom:6px; }
+      .step p{ margin:0; font-size:.88rem; color:#f3d9dc; }
+      @media (prefers-color-scheme: dark){ .step p{ color:var(--muted); } }
+      .step p b{ color:#ffd98a; }
+      @media (prefers-color-scheme: dark){ .step p b{ color:var(--gold); } }
+      .guarantees{ display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin-bottom:44px; }
+      @media (max-width:980px){ .guarantees{ grid-template-columns:repeat(2,1fr); } }
+      @media (max-width:520px){ .guarantees{ grid-template-columns:1fr; } }
+      .guar{ display:flex; gap:12px; align-items:flex-start; background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.16); border-radius:14px; padding:16px 18px; }
+      @media (prefers-color-scheme: dark){ .guar{ background:var(--surface); border-color:var(--line); } }
+      .guar svg{ flex:none; margin-top:2px; }
+      .guar b{ display:block; font-size:.98rem; }
+      .guar span{ font-size:.87rem; color:#f3d9dc; }
+      @media (prefers-color-scheme: dark){ .guar span{ color:var(--muted); } }
+      .trust-sub{ font-family:"Playfair Display",serif; font-size:1.45rem; font-weight:700; color:#fff; margin:0 0 6px; }
+      @media (prefers-color-scheme: dark){ .trust-sub{ color:var(--ink); } }
+      .trust-sub + p{ color:#eec9cd; margin:0 0 22px; max-width:44rem; }
+      @media (prefers-color-scheme: dark){ .trust-sub + p{ color:var(--muted); } }
+      .gallery{ display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-bottom:44px; }
+      @media (max-width:720px){ .gallery{ grid-template-columns:1fr; } }
+      .gallery figure{ margin:0; border-radius:14px; overflow:hidden; position:relative; }
+      .gallery img{ width:100%; height:250px; object-fit:cover; }
+      .gallery figcaption{ position:absolute; left:0; right:0; bottom:0; padding:26px 16px 12px; font-size:.88rem; font-weight:700; color:#fff; background:linear-gradient(transparent, rgba(20,5,8,.78)); }
+      .testis{ display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-bottom:44px; }
+      @media (max-width:860px){ .testis{ grid-template-columns:1fr; } }
+      .testi{ background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.16); border-radius:14px; padding:20px; }
+      @media (prefers-color-scheme: dark){ .testi{ background:var(--surface); border-color:var(--line); } }
+      .testi .stars{ color:#ffcf5c; letter-spacing:2px; font-size:.95rem; margin-bottom:8px; }
+      .testi p{ margin:0 0 12px; font-size:.95rem; }
+      .testi footer{ font-size:.85rem; color:#eec9cd; font-weight:700; }
+      @media (prefers-color-scheme: dark){ .testi footer{ color:var(--muted); } }
+      .delivery{ display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-bottom:36px; }
+      @media (max-width:860px){ .delivery{ grid-template-columns:1fr; } }
+      .deliv{ border:1px dashed rgba(255,255,255,.35); border-radius:14px; padding:18px 20px; }
+      @media (prefers-color-scheme: dark){ .deliv{ border-color:var(--line); } }
+      .deliv b{ display:flex; align-items:center; gap:8px; font-size:1rem; margin-bottom:4px; }
+      .deliv p{ margin:0; font-size:.89rem; color:#f3d9dc; }
+      @media (prefers-color-scheme: dark){ .deliv p{ color:var(--muted); } }
+      .trust-cta{ display:flex; flex-wrap:wrap; gap:14px; align-items:center; justify-content:space-between; background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.18); border-radius:16px; padding:22px 24px; }
+      @media (prefers-color-scheme: dark){ .trust-cta{ background:var(--surface); border-color:var(--line); } }
+      .trust-cta b{ font-family:"Playfair Display",serif; font-size:1.25rem; display:block; }
+      .trust-cta span{ font-size:.92rem; color:#eec9cd; }
+      @media (prefers-color-scheme: dark){ .trust-cta span{ color:var(--muted); } }
+
+      /* ---------- tentang & faq ---------- */
+      .about-grid{ display:grid; grid-template-columns:.9fr 1.1fr; gap:40px; align-items:center; }
+      @media (max-width:860px){ .about-grid{ grid-template-columns:1fr; } }
+      .about-grid img{ border-radius:16px; box-shadow:var(--shadow); width:100%; height:100%; object-fit:cover; aspect-ratio:4/3; }
+      .about-grid h2{ font-size:clamp(1.6rem,4vw,2.2rem); margin-bottom:12px; }
+      .about-grid p{ color:var(--muted); margin:0 0 14px; }
+      .about-list{ list-style:none; padding:0; margin:18px 0 0; display:grid; gap:10px; }
+      .about-list li{ display:flex; gap:10px; align-items:flex-start; font-weight:600; }
+      .about-list svg{ flex:none; margin-top:3px; }
+      details{ background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:4px 20px; margin-bottom:10px; }
+      summary{ font-weight:700; cursor:pointer; padding:12px 0; display:flex; align-items:center; }
+      details p{ color:var(--muted); margin:0 0 16px; font-size:.95rem; }
+
+      /* ---------- kontak / order ---------- */
+      .kontak{ background:var(--surface2); border-top:1px solid var(--line); }
+      .kontak-grid{ display:grid; grid-template-columns:1fr 1fr; gap:36px; }
+      @media (max-width:860px){ .kontak-grid{ grid-template-columns:1fr; } }
+      .info-card{ background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:24px; margin-bottom:16px; }
+      .info-card h3{ font-size:1.15rem; margin-bottom:8px; }
+      .info-card p{ margin:0 0 6px; color:var(--muted); font-size:.95rem; }
+      .info-card a{ color:var(--maroon); font-weight:700; }
+      form.order{ background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:24px; }
+      form.order h3{ font-size:1.2rem; margin-bottom:4px; }
+      form.order > p{ color:var(--muted); font-size:.9rem; margin:0 0 18px; }
+      label{ display:block; font-weight:700; font-size:.88rem; margin-bottom:14px; }
+      input[type="text"], select, textarea{ width:100%; margin-top:6px; padding:11px 12px; border:1px solid var(--line); border-radius:10px; font:inherit; font-size:.95rem; background:var(--bg); color:var(--ink); }
+      textarea{ min-height:74px; resize:vertical; }
+      form.order .btn{ width:100%; font-size:1rem; padding:13px; }
+
+      footer.site{ padding:34px 0 110px; text-align:center; color:var(--muted); font-size:.88rem; }
+      footer.site b{ color:var(--ink); font-family:"Playfair Display",serif; font-size:1.05rem; }
+
+      .wa-float{ position:fixed; right:18px; bottom:18px; z-index:60; width:58px; height:58px; border-radius:50%; background:var(--wa); display:flex; align-items:center; justify-content:center; box-shadow:0 8px 24px rgba(18,140,70,.4); text-decoration:none; }
+      .wa-float:hover{ background:var(--wa-deep); }
+    </style>
+  </head>
+  <body>
+    <header class="nav">
+      <div class="wrap nav-in">
+        <a class="brand" href="index.html">Queen <span>Tailor</span></a>
+        <nav class="nav-links">
+          <a href="index.html">Beranda</a>
+          <a href="layanan.html">Layanan</a>
+          <a href="harga.html" class="active">Harga</a>
+          <a href="cara-order.html">Cara Order Aman</a>
+          <a href="kontak.html">Kontak</a>
+          <a class="btn btn-wa" href="https://wa.me/6285111885312?text=Halo%20Queen%20Tailor%2C%20saya%20mau%20tanya-tanya%20dulu%20soal%20jahit." target="_blank" rel="noopener">Order via WA</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section id="harga" class="harga">
+        <div class="wrap">
+          <div class="sec-head">
+            <div class="rule"></div>
+            <h2>Daftar Harga Jasa Jahit</h2>
+            <p>Harga di bawah adalah ongkos jahit saja (kain dari pelanggan), diambil dari titik tengah tarif penjahit rumahan dari beberapa sumber — jadi wajar dan transparan, tidak kemahalan, tidak juga banting harga.</p>
+          </div>
+          <div class="price-table">
+            <div class="prow"><div class="item"><b>Blus / atasan wanita</b><span>Model standar, termasuk pasang kancing</span></div><div class="val"><small>mulai</small>Rp75.000</div></div>
+            <div class="prow"><div class="item"><b>Gamis / dress wanita</b><span>Tergantung model dan kerumitan</span></div><div class="val"><small>mulai</small>Rp150.000</div></div>
+            <div class="prow"><div class="item"><b>Kebaya</b><span>Brokat / tile, belum termasuk payet</span></div><div class="val"><small>mulai</small>Rp250.000</div></div>
+            <div class="prow"><div class="item"><b>Kemeja pria</b><span>Lengan pendek / panjang, polos atau batik</span></div><div class="val"><small>mulai</small>Rp75.000</div></div>
+            <div class="prow"><div class="item"><b>Celana / rok</b><span>Celana bahan, rok span / A-line</span></div><div class="val"><small>mulai</small>Rp80.000</div></div>
+            <div class="prow"><div class="item"><b>Seragam sekolah (1 stel)</b><span>SD, SMP, SMA — atasan + bawahan</span></div><div class="val"><small>mulai</small>Rp100.000</div></div>
+            <div class="prow"><div class="item"><b>Seragam kantor / organisasi</b><span>Satuan atau rombongan, harga menyesuaikan jumlah</span></div><div class="val"><small>mulai</small>Rp90.000/pcs</div></div>
+            <div class="prow"><div class="item"><b>Permak ringan</b><span>Potong bawah, kecilkan, pendekkan</span></div><div class="val"><small>mulai</small>Rp20.000</div></div>
+            <div class="prow"><div class="item"><b>Ganti resleting</b><span>Celana, rok, atau baju</span></div><div class="val"><small>mulai</small>Rp25.000</div></div>
+          </div>
+          <p class="harga-note">Harga akhir dikonfirmasi dulu lewat WhatsApp sebelum pengerjaan — tergantung model, bahan, dan tingkat kesulitan. Tidak ada biaya tambahan diam-diam: kalau ada perubahan, pasti dibicarakan dulu. Referensi kisaran: daftar ongkos jahit &amp; ongkos jahit rumahan 2026 (SMKN 1 Kertosono) dan daftar harga jasa jahit di Tokopedia.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site">
+      <div class="wrap">
+        <b>Queen Tailor</b><br />
+        Tanjung Mulia, Kec. Bunga Mas, Kab. Bengkulu Selatan, Bengkulu · WA 0851-1188-5312<br />
+        Jahit baju wanita · baju pria · kebaya · seragam · permak
+      </div>
+    </footer>
+
+    <a class="wa-float" href="https://wa.me/6285111885312?text=Halo%20Queen%20Tailor%2C%20saya%20mau%20tanya-tanya%20dulu%20soal%20jahit." target="_blank" rel="noopener" aria-label="Chat WhatsApp Queen Tailor">
+      <svg width="29" height="29" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.3.8-1.7 1.6-2.4 1.6-.6.1-1.4.2-4.7-1-4-1.6-6.5-5.6-6.7-5.9-.2-.3-1.6-2.1-1.6-4s.9-2.8 1.3-3.1c.3-.4.7-.5 1-.5h.7c.2 0 .5-.1.8.6l1 2.4c.1.2.1.5 0 .7l-.5.7-.5.6c-.2.2-.3.4-.1.7.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.3 1.1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>
+    </a>
+
+
+    <script>
+      var _f = document.getElementById('orderForm');
+      if (_f) _f.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var nama = document.getElementById('fNama').value.trim();
+        var layanan = document.getElementById('fLayanan').value;
+        var catatan = document.getElementById('fCatatan').value.trim();
+        var lines = ['Halo Queen Tailor, saya mau order jahit.'];
+        if (nama) lines.push('Nama: ' + nama);
+        lines.push('Layanan: ' + layanan);
+        if (catatan) lines.push('Catatan: ' + catatan);
+        lines.push('Mohon info estimasi harga dan waktu pengerjaannya. Terima kasih.');
+        var url = 'https://wa.me/6285111885312?text=' + encodeURIComponent(lines.join('\n'));
+        window.open(url, '_blank', 'noopener');
+      });
+    </script>
+  </body>
+</html>
